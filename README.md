@@ -34,43 +34,31 @@ Este repo **documenta** plataformas reais no ar. O código-fonte dos sistemas co
 ## Detalhes por projeto
 
 ### Bolão Grupo Dezenas · [dezin.com.br](https://dezin.com.br/)
-
 - Concursos e grupos de dezenas
 - Sistema de afiliados
 - Módulo financeiro completo
 - Integração **PIX** automática
 - Dashboard administrativo
 
-### Bingo Dezin · [dezinbingo.com.br](https://dezinbingo.com.br/)
-
-- Salas de bingo automáticas
-- Cartelas e sorteios
-- Controle financeiro integrado
-- Plataforma em produção contínua
-
 ### Elite da Sorte · [elitedasorte.com.br](https://elitedasorte.com.br/)
-
 - Rifas digitais prontas para vender
 - **PIX na hora** — confirmação automática
 - Compra sem cadastro obrigatório
 - Sorteio integrado na plataforma
 
-### Aconteceu Ganho · [aconteceuganhou.bet](https://aconteceuganhou.bet/)
+### CineLive · [cinelive.pro](https://cinelive.pro/)
+- Filmes e séries sob demanda
+- Eventos e canais ao vivo
+- Catálogo IPTV
+- Cadastro e área do usuário
 
-- Sorteios e promoções online
-- Gestão de prêmios
-- Painel administrativo
-- API PIX
-
-### FrancaPlace · [francaplace.com.br](https://francaplace.com.br/)
-
-- Marketplace **100% local** (Franca, SP)
-- Categorias: restaurantes, lojas, serviços
-- Cadastro de lojistas e vitrine digital
-- Contato direto via WhatsApp
+### Arena Da Bola · [arenadabola.com](https://arenadabola.com/)
+- Notícias de futebol 24h
+- Cobertura de competições (Brasileirão, Libertadores, Copa…)
+- Seção **UFC no Arena**
+- Programação TV e ao vivo
 
 ### DevDezin Portfolio · [devdezin.com.br](https://devdezin.com.br/)
-
 - Site pessoal open source
 - SEO, sitemap, Schema.org
 - Deploy em VPS com Nginx + SSL
