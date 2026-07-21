@@ -23,13 +23,13 @@ Este repo **documenta** plataformas reais no ar. O código-fonte dos sistemas co
 | # | Projeto | Descrição | Stack | Link |
 |---|---------|-----------|-------|------|
 | 1 | **Bolão Grupo Dezenas** | Bolão online com concursos, afiliados, financeiro, PIX e dashboard administrativo | Next.js · Prisma · MySQL · PIX | [dezin.com.br](https://dezin.com.br/) |
-| 2 | **Bingo Dezin** | Bingo online com salas automáticas, cartelas, sorteios e sistema financeiro | React · TypeScript · Prisma | [dezinbingo.com.br](https://dezinbingo.com.br/) |
-| 3 | **Elite da Sorte** | Rifas digitais com PIX instantâneo, sorteio integrado e painel admin | Next.js · Node.js · MySQL | [elitedasorte.com.br](https://elitedasorte.com.br/) |
-| 4 | **Aconteceu Ganho** | Sorteios e promoções online com participação digital e gestão de prêmios | Next.js · TypeScript · Prisma · PIX | [aconteceuganhou.bet](https://aconteceuganhou.bet/) |
-| 5 | **FrancaPlace** | Marketplace local de Franca — lojas, categorias, vitrine e cadastro de comerciantes | Next.js · TypeScript · Prisma · React | [francaplace.com.br](https://francaplace.com.br/) |
-| 6 | **DevDezin Portfolio** | Portfólio profissional open source — React, TypeScript, Tailwind, SEO | React · Vite · TypeScript · Tailwind | [devdezin.com.br](https://devdezin.com.br/) |
+| 2 | **Elite da Sorte** | Rifas digitais com PIX instantâneo, sorteio integrado e painel admin | Next.js · Node.js · MySQL | [elitedasorte.com.br](https://elitedasorte.com.br/) |
+| 3 | **CineLive** | Filmes, séries e eventos ao vivo | Next.js · TypeScript · Streaming | [cinelive.pro](https://cinelive.pro/) |
+| 4 | **Arena Da Bola** | Notícias de futebol 24h, competições e UFC | Next.js · TypeScript · MySQL · APIs | [arenadabola.com](https://arenadabola.com/) |
+| 5 | **DevDezin Portfolio** | Portfólio profissional open source — React, TypeScript, Tailwind, SEO | React · Vite · TypeScript · Tailwind | [devdezin.com.br](https://devdezin.com.br/) |
 
 ---
+
 
 ## Detalhes por projeto
 
